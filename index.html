@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cerrajería Barona | Cerrajero Automotriz 24/7 en Mexicali, B.C.</title>
+  <meta name="description" content="Cerrajería automotriz en Mexicali: duplicado de llaves, llaves con chip, apertura de autos sin daños y reparación de cerraduras. Servicio rápido, garantizado y disponible 24/7.">
+  <meta name="keywords" content="cerrajero automotriz Mexicali, duplicado de llaves, llaves con chip, apertura de autos, cerrajería a domicilio, llaves de auto, reparación de cerraduras, Cerrajería Barona">
+  <meta name="author" content="Cerrajería Barona">
+  <meta property="og:title" content="Cerrajería Barona | Cerrajero Automotriz 24/7">
+  <meta property="og:description" content="Duplicado de llaves, llaves con chip y apertura de autos sin daños. Servicio a domicilio en Mexicali, B.C., disponible las 24 horas.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/logo.png">
+  <meta property="og:locale" content="es_MX">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       LOADER
+  ══════════════════════════════════════════════════════ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-bulb">
+      <img src="img/logo.png" alt="Cerrajería Barona">
+    </div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <span class="loader-text">Cargando...</span>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════════════ -->
+  <header id="navbar" role="banner">
+    <div class="container">
+      <div class="nav-inner">
+
+        <a href="#hero" class="nav-logo" aria-label="Cerrajería Barona — inicio">
+          <div class="nav-logo-badge" aria-hidden="true">
+            <img class="nav-logo-img" src="img/logo.png" alt="">
+          </div>
+          <div class="nav-logo-copy">
+            <span>Cerrajería</span>
+            <span>Barona</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal">
+          <ul class="nav-links">
+            <li><a href="#why">Ventajas</a></li>
+            <li><a href="#ambientes">Servicios</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#producto">Llaves con Chip</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <a href="https://wa.me/526861471026" target="_blank" rel="noopener noreferrer"
+           class="btn-gold nav-cta" style="font-size:13px; padding:12px 26px;">
+          Servicio 24/7
+        </a>
+
+        <button class="hamburger" id="hamburger"
+                aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mob-menu" aria-label="Menú móvil">
+      <a href="#why">Ventajas</a>
+      <a href="#ambientes">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#producto">Llaves con Chip</a>
+      <a href="#contacto">Contacto</a>
+      <a href="https://wa.me/526861471026" target="_blank" rel="noopener noreferrer">Servicio 24/7 →</a>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════════ -->
+  <main>
+    <section id="hero" aria-labelledby="hero-heading">
+
+      <!-- Parallax background image (fixed) -->
+      <div class="hero-bg" aria-hidden="true"></div>
+      <!-- Dark overlays -->
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <!-- Grid texture -->
+      <div class="hero-grid" aria-hidden="true"></div>
+      <!-- Canvas particle orbs -->
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Light shafts -->
+      <div class="hero-rays" aria-hidden="true">
+        <div class="hero-ray r1"></div>
+        <div class="hero-ray r2"></div>
+        <div class="hero-ray r3"></div>
+        <div class="hero-ray r4"></div>
+        <div class="hero-ray r5"></div>
+      </div>
+      <!-- Film grain overlay -->
+      <div class="hero-grain" aria-hidden="true"></div>
+      <!-- One-shot scan reveal -->
+      <div class="hero-scanline" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+
+          <!-- Live badge -->
+          <div class="hero-badge" id="hero-badge" aria-hidden="true">
+            <div class="badge-dot"></div>
+            Cerrajería Automotriz · Mexicali, B.C.
+          </div>
+
+          <!-- Animated title -->
+          <h1 class="hero-title" id="hero-heading">
+            <span class="line"><span>La llave que abre</span></span>
+            <span class="line"><span>todo, justo cuando</span></span>
+            <span class="line"><span class="accent">más la necesitas.</span></span>
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="hero-sub" id="hero-sub">
+            Cerrajería automotriz especializada en <strong>duplicado de llaves, llaves con chip y apertura de autos</strong> sin dañar tu vehículo. Atención rápida y garantizada en Mexicali y alrededores.
+          </p>
+
+          <!-- CTAs -->
+          <div class="hero-ctas" id="hero-ctas">
+            <a href="#contacto" class="btn-gold">
+              Solicitar Cotización
+              <i class="fa-solid fa-arrow-right" style="font-size:12px;"></i>
+            </a>
+            <a href="#ambientes" class="btn-outline">
+              <i class="fa-solid fa-key" style="font-size:15px; color:var(--gray);"></i>
+              Ver Servicios
+            </a>
+          </div>
+
+          <!-- Trust bar -->
+          <div class="hero-trust" id="hero-trust" aria-label="Credenciales">
+            <div class="trust-item">
+              <i class="fa-solid fa-shield-halved"></i>
+              Garantía en el servicio
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <i class="fa-solid fa-bolt"></i>
+              Respuesta Inmediata
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <i class="fa-solid fa-location-dot"></i>
+              Mexicali, B.C.
+            </div>
+          </div>
+
+        </div><!-- /.hero-content -->
+      </div>
+
+      <!-- Scroll cue -->
+      <div class="scroll-cue" aria-hidden="true">
+        <div class="scroll-mouse">
+          <div class="scroll-mouse-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         MARQUEE
+    ══════════════════════════════════════════════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-inner" id="marquee"></div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════
+         WHY — Features
+    ══════════════════════════════════════════════════ -->
+    <section id="why" aria-labelledby="why-heading">
+      <div class="container">
+
+        <div class="why-header">
+          <div class="reveal">
+            <div class="label">La diferencia</div>
+            <h2 class="why-quote" id="why-heading">
+              La diferencia no siempre está en el auto…
+              <em> está en quién tiene la llave correcta.</em>
+            </h2>
+          </div>
+          <p class="why-sub reveal d2">
+            En Cerrajería Barona combinamos experiencia técnica con herramientas especializadas para resolver cualquier emergencia automotriz, sin dañar tu vehículo y sin hacerte esperar.
+          </p>
+        </div>
+
+        <div class="features-grid">
+
+          <div class="f-card reveal">
+            <div class="f-num" aria-hidden="true">01</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-key"></i>
+            </div>
+            <h3>Duplicado y Programación</h3>
+            <p>Copiamos y programamos llaves simples, con chip y de control para prácticamente cualquier marca y modelo.</p>
+          </div>
+
+          <div class="f-card reveal d1">
+            <div class="f-num" aria-hidden="true">02</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-unlock-keyhole"></i>
+            </div>
+            <h3>Apertura Sin Daños</h3>
+            <p>Técnica profesional que abre tu auto sin rayones, sin romper chapas y sin dejar rastro alguno.</p>
+          </div>
+
+          <div class="f-card reveal d2">
+            <div class="f-num" aria-hidden="true">03</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <h3>Servicio a Domicilio</h3>
+            <p>Vamos a donde estés: casa, trabajo o carretera. Servicio móvil listo para salir en minutos.</p>
+          </div>
+
+          <div class="f-card reveal d3">
+            <div class="f-num" aria-hidden="true">04</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>Garantía y Confianza</h3>
+            <p>Trabajo respaldado, técnicos capacitados y herramienta especializada. Tu seguridad es la prioridad.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         EMERGENCIAS — Fondo fijo
+    ══════════════════════════════════════════════════ -->
+    <section class="fixed-story fixed-story--emergency" id="emergencias"
+             aria-labelledby="emergencias-heading">
+      <div class="container">
+        <div class="fixed-story-card reveal">
+          <div class="fixed-story-kicker">
+            <span aria-hidden="true"></span>
+            Emergencias automotrices · 24/7
+          </div>
+          <h2 id="emergencias-heading">
+            No importa la hora.<br>
+            <strong>La solución va hasta ti.</strong>
+          </h2>
+          <p>
+            Si dejaste las llaves dentro, se dañó el cilindro o tu auto no reconoce el chip,
+            llegamos con el equipo necesario para diagnosticar y resolver en el lugar.
+          </p>
+          <ul class="fixed-story-points" aria-label="Beneficios del servicio de emergencia">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Apertura sin daños</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Programación en sitio</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Mexicali y alrededores</li>
+          </ul>
+          <div class="fixed-story-actions">
+            <a class="btn-gold"
+               href="https://wa.me/526861471026?text=Hola%20Cerrajer%C3%ADa%20Barona%2C%20necesito%20un%20servicio%20de%20emergencia."
+               target="_blank" rel="noopener noreferrer">
+              Pedir ayuda ahora
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            </a>
+            <a class="fixed-story-phone" href="tel:+526861471026">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              686 147 1026
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         AMBIENTES — Tipos de luz
+    ══════════════════════════════════════════════════ -->
+    <section id="ambientes" aria-labelledby="amb-heading">
+      <div class="container">
+
+        <div class="ambientes-top">
+          <div class="reveal">
+            <div class="label">Nuestros Servicios</div>
+            <h2 class="section-title" id="amb-heading">
+              Cerrajería automotriz<br>
+              <span class="gold">hecha para resolver rápido</span>
+            </h2>
+            <p style="color:var(--gray); margin-top:16px; font-size:15.5px; max-width:440px; line-height:1.7;">
+              Desde una copia de llave hasta una emergencia total, tenemos la solución exacta para tu vehículo.
+            </p>
+          </div>
+          <div class="reveal d2">
+            <span class="ambiente-pill">¿Qué necesitas hoy?</span>
+          </div>
+        </div>
+
+        <div class="ambientes-grid">
+
+          <!-- Duplicado de llaves -->
+          <div class="amb-card reveal">
+            <img class="amb-img"
+              src="https://images.unsplash.com/photo-1749477417968-2bc986bc6a42?q=80&w=1400&auto=format&fit=crop"
+              alt="Taller de cerrajería con máquinas para duplicado de llaves">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(224,32,47,0.15); border-color:rgba(224,32,47,0.4);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-key" style="color:#ff8b93;"></i>
+              </div>
+              <h3>Duplicado de Llaves</h3>
+              <p>Copias exactas y llaves con chip para la mayoría de marcas, hechas al momento.</p>
+              <div class="amb-temp">Servicio Express — Mismo Día</div>
+            </div>
+          </div>
+
+          <!-- Reparación de cerraduras -->
+          <div class="amb-card reveal d1">
+            <img class="amb-img"
+              src="https://images.unsplash.com/photo-1495627076173-9ae37faaee46?q=80&w=1400&auto=format&fit=crop"
+              alt="Técnico reparando el mecanismo de la cerradura de una puerta de auto">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(255,255,255,0.1); border-color:rgba(255,255,255,0.3);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-screwdriver-wrench" style="color:white;"></i>
+              </div>
+              <h3>Reparación de Cerraduras</h3>
+              <p>Reparamos cilindros, chapas y mecanismos dañados por golpes, clima o desgaste.</p>
+              <div class="amb-temp">Diagnóstico Sin Costo</div>
+            </div>
+          </div>
+
+          <!-- Apertura de autos -->
+          <div class="amb-card reveal d2">
+            <img class="amb-img"
+              src="https://images.unsplash.com/photo-1611697566379-1c3685ad3548?q=80&w=1400&auto=format&fit=crop"
+              alt="Manija y seguro de la puerta de un auto en primer plano">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(224,32,47,0.15); border-color:rgba(224,32,47,0.4);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-car-side" style="color:#ff8b93;"></i>
+              </div>
+              <h3>Apertura de Autos</h3>
+              <p>¿Te quedaste afuera? Abrimos tu auto en minutos, sin dañar la carrocería ni el seguro.</p>
+              <div class="amb-temp">Respuesta 24/7</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Video: trabajo real -->
+        <div class="reveal d3">
+          <div class="video-showcase">
+            <video controls playsinline preload="metadata"
+                   poster="img/trabajo-cerrajeria-automotriz.jpg"
+                   aria-label="Video de reparación real de una cerradura automotriz">
+              <source src="video/reparacion-cerradura-automotriz.mp4" type="video/mp4">
+            </video>
+            <div class="video-showcase-copy">
+              <span class="video-tag"><i class="fa-solid fa-circle-play"></i> Trabajo real</span>
+              <h4>Así resolvemos cada servicio</h4>
+              <p>Cilindro y llave de auto desarmados y reparados en nuestro taller. Precisión y experiencia en cada pieza.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         PROCESO — How we work
+    ══════════════════════════════════════════════════ -->
+    <section id="proceso" aria-labelledby="proceso-heading">
+      <div class="container">
+
+        <div class="proceso-header reveal">
+          <div class="label">Cómo trabajamos</div>
+          <h2 class="section-title" id="proceso-heading">
+            Simple, rápido y <span class="gold">sin complicaciones</span>
+          </h2>
+          <p>Desde tu llamada hasta la solución final, así de fácil es trabajar con nosotros.</p>
+        </div>
+
+        <div class="proceso-grid">
+
+          <div class="proceso-step reveal">
+            <div class="step-number">Paso 01</div>
+            <h3>Contacto Inmediato</h3>
+            <p>Llámanos o escríbenos por WhatsApp. Te atendemos al instante, a cualquier hora del día.</p>
+          </div>
+
+          <div class="proceso-step reveal d1">
+            <div class="step-number">Paso 02</div>
+            <h3>Diagnóstico en Sitio</h3>
+            <p>Evaluamos tu auto o llave donde te encuentres y te damos un precio claro, sin sorpresas.</p>
+          </div>
+
+          <div class="proceso-step reveal d2">
+            <div class="step-number">Paso 03</div>
+            <h3>Solución Garantizada</h3>
+            <p>Resolvemos ahí mismo: duplicado, apertura o reparación, con garantía en el servicio.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         CONTROL DE CALIDAD — Fondo limpio
+    ══════════════════════════════════════════════════ -->
+    <section id="control-calidad" aria-labelledby="calidad-heading">
+      <div class="container">
+        <div class="quality-header">
+          <div class="reveal">
+            <div class="label">Control de calidad</div>
+            <h2 class="section-title" id="calidad-heading">
+              Antes de entregar,<br>
+              <span class="gold">comprobamos cada detalle</span>
+            </h2>
+          </div>
+          <p class="quality-intro reveal d2">
+            Una llave no está lista hasta que enciende, abre y responde correctamente.
+            Por eso cada servicio termina con una revisión completa frente a ti.
+          </p>
+        </div>
+
+        <div class="quality-grid" role="list">
+          <article class="quality-card reveal" role="listitem">
+            <div class="quality-number" aria-hidden="true">01</div>
+            <div class="quality-icon" aria-hidden="true">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <h3>Diagnóstico preciso</h3>
+            <p>Revisamos llave, chip, cilindro y sistema de encendido para trabajar sobre la causa real.</p>
+          </article>
+
+          <article class="quality-card reveal d1" role="listitem">
+            <div class="quality-number" aria-hidden="true">02</div>
+            <div class="quality-icon" aria-hidden="true">
+              <i class="fa-solid fa-car-on"></i>
+            </div>
+            <h3>Prueba completa</h3>
+            <p>Comprobamos apertura, cierre, encendido y reconocimiento del transponder antes de terminar.</p>
+          </article>
+
+          <article class="quality-card reveal d2" role="listitem">
+            <div class="quality-number" aria-hidden="true">03</div>
+            <div class="quality-icon" aria-hidden="true">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>Entrega con respaldo</h3>
+            <p>Te explicamos el trabajo realizado y entregamos una solución probada, limpia y garantizada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         PRODUCTO ESTRELLA
+    ══════════════════════════════════════════════════ -->
+    <section id="producto" aria-labelledby="prod-heading">
+      <div class="container">
+        <div class="producto-wrap">
+
+          <!-- Info -->
+          <div class="reveal">
+            <div class="label">Especialidad</div>
+            <h2 class="section-title" id="prod-heading">
+              Llaves con chip y control<br>
+              <span class="gold">como si fueran de agencia</span>
+            </h2>
+            <p class="producto-lead">
+              Programamos llaves transponder, controles y llaves inteligentes con equipo profesional. El mismo resultado que la agencia, en menos tiempo y a mejor precio.
+            </p>
+
+            <ul class="feature-rows" aria-label="Beneficios del servicio de llaves con chip">
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-microchip"></i></div>
+                <div>
+                  <h4>Programación de Transponder</h4>
+                  <p>Codificamos el chip de tu llave para que tu auto la reconozca sin dar falla.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-sack-dollar"></i></div>
+                <div>
+                  <h4>Ahorro Real</h4>
+                  <p>Una alternativa mucho más económica que la agencia, con la misma calidad y garantía.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-award"></i></div>
+                <div>
+                  <h4>Trabajo Certificado</h4>
+                  <p>Equipo especializado y técnicos con experiencia comprobable en marcas nacionales e importadas.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-wrench"></i></div>
+                <div>
+                  <h4>Todo Tipo de Vehículo</h4>
+                  <p>Autos, camionetas y comerciales — sedán, SUV o pickup, tenemos la llave correcta.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="specs-bar" role="list" aria-label="Compromisos de servicio">
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">24/7</span>
+                <span class="spec-name">Disponibilidad</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">100%</span>
+                <span class="spec-name">Garantía</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">Al Instante</span>
+                <span class="spec-name">Diagnóstico</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">Todas</span>
+                <span class="spec-name">Las Marcas</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual -->
+          <div class="reveal d2">
+            <div class="panel-scene">
+              <img class="led-panel-body"
+                   src="img/trabajo-cerrajeria-automotriz.jpg"
+                   alt="Cilindro de cerradura automotriz, llave y herramientas durante una reparación real de Cerrajería Barona">
+              <div class="p-badge pb-tl" aria-hidden="true">
+                <div class="p-badge-dot"></div>
+                Trabajo real — Taller Barona
+              </div>
+              <div class="p-badge pb-br" aria-hidden="true">
+                <i class="fa-solid fa-key" style="color:var(--gold);"></i>
+                Llave + Cilindro Automotriz
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         STATS
+    ══════════════════════════════════════════════════ -->
+    <section id="stats" aria-label="Estadísticas clave">
+      <div class="container">
+        <div class="stats-grid reveal" role="list">
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num"
+                 data-count="24" data-suffix="/7"
+                 aria-label="24/7">0</div>
+            <div class="stat-lbl">Servicio<br>disponible</div>
+          </div>
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num"
+                 data-count="100" data-suffix="%"
+                 aria-label="100%">0</div>
+            <div class="stat-lbl">Garantía en<br>cada servicio</div>
+          </div>
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num"
+                 data-count="30" data-suffix=" min"
+                 aria-label="30 minutos">0</div>
+            <div class="stat-lbl">Tiempo de respuesta<br>estimado*</div>
+          </div>
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num"
+                 data-count="7" data-suffix=" días"
+                 aria-label="7 días">0</div>
+            <div class="stat-lbl">Atención toda<br>la semana</div>
+          </div>
+
+        </div>
+        <p style="text-align:center; font-size:11.5px; color:var(--gray-dim); margin-top:22px;">
+          *Tiempo estimado de llegada, puede variar según tu ubicación en Mexicali y alrededores.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         SECTORES
+    ══════════════════════════════════════════════════ -->
+    <section id="sectores" aria-labelledby="sec-heading">
+      <div class="container">
+
+        <div class="sectores-hdr reveal">
+          <div class="label">Cobertura</div>
+          <h2 class="section-title" id="sec-heading">
+            Servicio para <span class="gold">cada situación</span>
+          </h2>
+          <p>Sin importar la marca, el modelo o la urgencia, tenemos la herramienta y la experiencia para resolverlo.</p>
+        </div>
+
+        <div class="sectores-grid" role="list">
+          <div class="sector-card reveal" role="listitem">
+            <i class="fa-solid fa-car sector-icon" aria-hidden="true"></i>
+            <h3>Autos Particulares</h3>
+          </div>
+          <div class="sector-card reveal d1" role="listitem">
+            <i class="fa-solid fa-truck-pickup sector-icon" aria-hidden="true"></i>
+            <h3>Camionetas y Pickups</h3>
+          </div>
+          <div class="sector-card reveal d2" role="listitem">
+            <i class="fa-solid fa-truck sector-icon" aria-hidden="true"></i>
+            <h3>Flotillas y Comerciales</h3>
+          </div>
+          <div class="sector-card reveal d3" role="listitem">
+            <i class="fa-solid fa-triangle-exclamation sector-icon" aria-hidden="true"></i>
+            <h3>Emergencias 24/7</h3>
+          </div>
+          <div class="sector-card reveal d4" role="listitem">
+            <i class="fa-solid fa-road sector-icon" aria-hidden="true"></i>
+            <h3>Asistencia en Carretera</h3>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         TRABAJO REAL — Fondo fijo
+    ══════════════════════════════════════════════════ -->
+    <section class="fixed-story fixed-story--workshop"
+             aria-labelledby="trabajo-heading">
+      <div class="container">
+        <div class="fixed-story-card fixed-story-card--right reveal">
+          <div class="fixed-story-kicker">
+            <span aria-hidden="true"></span>
+            Trabajo real · Taller Barona
+          </div>
+          <h2 id="trabajo-heading">
+            Precisión en cada pieza.<br>
+            <strong>Confianza en cada giro.</strong>
+          </h2>
+          <p>
+            Trabajamos cerraduras, cilindros y llaves automotrices con herramienta especializada.
+            Sin improvisaciones: cada mecanismo se revisa, repara y prueba antes de volver a tus manos.
+          </p>
+          <div class="fixed-story-metrics" role="list" aria-label="Compromisos del taller">
+            <div role="listitem">
+              <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+              <span><strong>Equipo profesional</strong> para cada diagnóstico</span>
+            </div>
+            <div role="listitem">
+              <i class="fa-solid fa-award" aria-hidden="true"></i>
+              <span><strong>Trabajo garantizado</strong> en cada servicio</span>
+            </div>
+          </div>
+          <a class="btn-gold" href="#contacto">
+            Cotizar mi servicio
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         CONTACTO
+    ══════════════════════════════════════════════════ -->
+    <section id="contacto" aria-labelledby="contact-heading">
+      <div class="container">
+
+        <div class="contact-hdr reveal">
+          <div class="label">Contacto</div>
+          <h2 class="section-title" id="contact-heading">
+            Hablemos de <span class="gold">tu emergencia o servicio</span>
+          </h2>
+          <p>Solicita tu cotización sin costo. Te respondemos de inmediato por WhatsApp o llamada.</p>
+        </div>
+
+        <div class="contact-box reveal">
+
+          <!-- Info panel -->
+          <div class="contact-info">
+            <h3>Atención Directa</h3>
+            <p class="ci-sub">Cerrajería automotriz a domicilio en Mexicali y alrededores, disponible las 24 horas.</p>
+
+            <ul class="ci-list">
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>Zona de Cobertura</h4>
+                  <p>Servicio móvil a domicilio en<br>
+                     Mexicali, Baja California<br>
+                     y zona conurbada.</p>
+                </div>
+              </li>
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>Teléfono</h4>
+                  <p>
+                    <a href="tel:+526861471026">686 147 1026</a>
+                  </p>
+                </div>
+              </li>
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>WhatsApp</h4>
+                  <p>Escríbenos y cotizamos en minutos.</p>
+                  <a href="https://wa.me/526861471026" target="_blank"
+                     rel="noopener noreferrer" class="ci-wa-link">
+                    Abrir chat →
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div><!-- /.contact-info -->
+
+          <!-- Form -->
+          <div class="contact-form-wrap">
+            <h3>Solicitar Cotización</h3>
+            <form id="wa-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="f-name">Nombre completo</label>
+                  <input type="text" id="f-name" class="form-control"
+                         placeholder="Ej. Juan Pérez" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="f-interest">¿Qué necesitas?</label>
+                  <select id="f-interest" class="form-control">
+                    <option>Cotización general</option>
+                    <option>Duplicado de llaves</option>
+                    <option>Llave con chip / control</option>
+                    <option>Apertura de auto</option>
+                    <option>Reparación de cerradura</option>
+                    <option>Emergencia 24/7</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="f-msg">Detalle del servicio</label>
+                <textarea id="f-msg" class="form-control" rows="4" required
+                          placeholder="Cuéntanos qué pasó: marca y modelo del auto, si tienes llave de repuesto, tu ubicación aproximada, etc."></textarea>
+              </div>
+              <button type="submit" class="form-submit">
+                <i class="fa-brands fa-whatsapp"></i>
+                Enviar a WhatsApp
+              </button>
+              <p class="form-note">
+                Al enviar serás redirigido a WhatsApp para continuar la conversación.
+              </p>
+            </form>
+          </div>
+
+        </div><!-- /.contact-box -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <div class="footer-logo-badge" aria-hidden="true">
+            <img src="img/logo.png" alt="">
+          </div>
+          <span>Cerrajería Barona</span>
+        </div>
+        <p class="footer-copy">
+          &copy; <span id="year"></span> Cerrajería Barona. Todos los derechos reservados. Mexicali, B.C.
+        </p>
+        <div class="footer-socials">
+          <a href="tel:+526861471026"
+             class="footer-soc" aria-label="Llamar por teléfono">
+            <i class="fa-solid fa-phone"></i>
+          </a>
+          <a href="https://wa.me/526861471026" target="_blank"
+             rel="noopener noreferrer" class="footer-soc" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════════
+       FLOATING WHATSAPP
+  ══════════════════════════════════════════════════════ -->
+  <a href="https://wa.me/526861471026?text=Hola%2C%20visit%C3%A9%20su%20sitio%20web%20y%20quisiera%20informaci%C3%B3n%20sobre%20servicio%20de%20cerrajer%C3%ADa%20automotriz."
+     target="_blank" rel="noopener noreferrer"
+     class="wa-btn" aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
