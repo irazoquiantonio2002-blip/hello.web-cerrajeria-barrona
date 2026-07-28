@@ -95,7 +95,7 @@
   if (marqueeInner) {
     const items = [
       'Duplicado de Llaves', 'Llaves con Chip', 'Apertura de Autos',
-      'Cerrajería Automotriz', 'Servicio 24/7', 'Mexicali B.C.',
+      'Cerrajería Automotriz', 'Diagnóstico Sin Costo', 'Mexicali B.C.',
       'Garantía en el Trabajo', 'Atención a Domicilio', 'Llaves Codificadas',
       'Cerraduras y Cilindros', 'Respuesta Inmediata', 'Técnicos Especializados'
     ];
